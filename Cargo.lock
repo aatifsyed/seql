@@ -3,5 +3,23 @@
 version = 4
 
 [[package]]
+name = "atomic-memcpy"
+version = "0.2.3"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "6aaa9f09859ee9170df951d47fda174fd24ee35b21548a6416e3c0a1ce491f36"
+dependencies = [
+ "portable-atomic",
+]
+
+[[package]]
+name = "portable-atomic"
+version = "1.13.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "c33a9471896f1c69cecef8d20cbe2f7accd12527ce60845ff44c153bb2a21b49"
+
+[[package]]
 name = "seql"
 version = "0.1.0"
+dependencies = [
+ "atomic-memcpy",
+]
